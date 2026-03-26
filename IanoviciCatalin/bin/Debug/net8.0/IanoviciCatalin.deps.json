@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "IanoviciCatalin/1.0.0": {
+        "runtime": {
+          "IanoviciCatalin.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IanoviciCatalin/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
